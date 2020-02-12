@@ -1,5 +1,3 @@
-# Life Simulation Life Form Behavior Rules
-
 ### Notes
 Terms shown in all caps inside of angle brackets (<>) are the XML tag names in the sample simulation data file.
 
