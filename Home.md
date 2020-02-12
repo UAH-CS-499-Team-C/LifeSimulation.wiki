@@ -1,5 +1,3 @@
-# Life Simulation 
-
 ### Rationale
 In October 1970 John H. Conway, a mathematician at the University of Cambridge published a description of a game he called “Life”.  It had only simple rules but became a sensation with many computer simulations written based on it.  Conway’s Game of Life also led to many other simulation of the behavior of living organisms.  The latest is Virtual Worm which simulates the nematode Caenorhabditis elegans.  The complexity of the simulation for this project lies somewhere between Conway’s Game of Life and Virtual Worn.
 
